@@ -1,4 +1,4 @@
-require('dotenv').config(); // <--- MOHIM
+
 
 const {
     Client,
@@ -22,15 +22,18 @@ const {
 } = require('discord.js');
 const sqlite3 = require('sqlite3').verbose();
 
+
+
 // ============ CONFIG ============
 const TOKEN = process.env.TOKEN;
 const CLIENT_ID = process.env.CLIENT_ID;
 const OWNER_ID = process.env.OWNER_ID;
 
 if (!TOKEN) {
-    console.error('❌ ERROR: TOKEN is missing in .env file!');
+    console.error('❌ ERROR: TOKEN is missing!');
     process.exit(1);
 }
+// ... (baqi l'code dyalek)
 
 // ============ ANTI-CRASH ============
 process.on('unhandledRejection', (err) => {
